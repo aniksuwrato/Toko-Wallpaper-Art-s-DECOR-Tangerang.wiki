@@ -16,7 +16,7 @@ Wallpaper berseni membutuhkan waktu pengerjaan yang cukup lama, apalagi jika ben
 
 Keunggulan Toko Wallpaper Art's DECOR Tangerang selain untuk melapisi dinding adalah untuk mendatangkan inspirasi kepada yang melihat wallpaper dan menjadi media untuk mendatangkan nuansa menarik di dinding rumah yang berbeda dengan dinding rumah yang lainnya yang tidak ditemukan di rumah yang lain. Artistik memberikan kesan mewah, dan berkarakter. Coba saja aplikasikan salah satu [Toko Wallpaper Art's DECOR Tangerang](http://agenwallpaperindonesia.com) yang memiliki nilai artistik tinggi pada dinding rumah maka lihat perbedaan kesan yang ditimbulkan.
 
-<div style="position:relative;height:0;padding-bottom:75.0%"><iframe src="https://www.youtube.com/embed/4gQnkROKZ9Y?ecver=2" width="480" height="360" frameborder="0" style="position:absolute;width:100%;height:100%;left:0" allowfullscreen></iframe></div>
+https://youtu.be/1t8ON6OQJ-g
 
  
 
